@@ -1,0 +1,479 @@
+{
+  "common": {
+    "searchCondition": "Search condition",
+    "search": "Search",
+    "reset": "Reset",
+    "add": "Add",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "id": "ID",
+    "new": "New",
+    "action": "Action",
+    "update": "Update",
+    "remove": "Remove",
+    "submit": "Submit",
+    "status": "Status",
+    "paid": "Paid",
+    "unpaid": "Unpaid",
+    "timedOut": "Timed Out",
+    "failed": "Failed",
+    "processing": "Processing",
+    "normal": "Normal",
+    "abnormal": "Abnormal",
+    "pay": "Pay",
+    "date": "Date",
+    "total": "Total",
+    "page": "Page",
+    "confirmCallback": "Confirm Callback",
+    "create": "Create",
+    "edit": "Edit",
+    "type": "Type",
+    "unknown": "Unknown",
+    "callbackCancelled": "Callback Cancelled",
+    "save": "Save",
+    "warning": "Warning",
+    "back": "Back",
+    "yes": "Yes",
+    "no": "No",
+    "delete": "Delete",
+    "transactionId": "Transaction ID",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "updateBalance": "Update balance",
+    "actions": "Actions",
+    "active": "Active",
+    "inactive": "Inactive",
+    "verify": "Verify",
+    "transferIn": "Transfer In",
+    "transferOut": "Transfer Out",
+    "all": "-- All --",
+    "comfirm": "Confirm",
+    "resetPassword": "Reset Password",
+    "modify": "Modify",
+    "publicBanker": "Public Banker",
+    "agentBanker": "Agent Banker"
+  },
+  "route": {
+    "dashboard": "Dashboard",
+    "financialManagement": "Financial Management",
+    "WalletManagement": "Wallet Management",
+    "memberManagement": "Member Management",
+    "memberList": "Members List",
+    "agentSetup": "Agent Setup",
+    "agentBanker": "Agent And Banker",
+    "walletLog": "Wallet Transfer Log",
+    "productManagement": "Products Management",
+    "bankerSetup": "Banker Setup",
+    "assignAuth": "Assign Auth",
+    "backOfficeManagement": "Back Office Management",
+    "roleManagement": "Role Management",
+    "adminAccount": "Admin Account",
+    "systemManagement": "System Management",
+    "announcement": "Announcement",
+    "maintenance": "Maintenance Mode",
+    "gameSetup": "Game Setup",
+    "productReport": "Product Report",
+    "memberWinLossReport": "Member Win/Loss Report",
+    "memberInvalidBetReport": "Member Invalid Bet Report",
+    "agentCommissionReport": "Agent Commission Report",
+    "platformCommission": "Platform Commission",
+    "hashGameCommission": "Hash Game Commission",
+    "memberTurnoverReport": "Member Turnover Report"
+
+  },
+  "login": {
+    "login": "Login",
+    "title": "Wellcome Back! ",
+    "username": "Username",
+    "password": "Password",
+    "captchaCode": "Captcha Code",
+    "passwordLength": "The password can not be less than 6 digits",
+    "requiredCaptcha": "Captcha code is required"
+  },
+  "dashboard": {
+    "todayTransactionAmount": "Today Deposit Amount",
+    "todayTransactionCount": "Today Deposit Count",
+    "totalTransactionAmount": "Total Deposit Amount",
+    "totalTransactionCount": "Total Deposit Count",
+    "todayWithdrawAmount": "Today Withdraw Amount",
+    "todayWithdrawCount": "Today Withdraw Count",
+    "totalWithdrawAmount": "Total Withdraw Amount",
+    "totalWithdrawCount": "Total Withdraw Count",
+    "deposit": "Deposit",
+    "withdraw": "Withdraw",
+    "changePassword": "Change Password",
+    "signOut": "Sign Out",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "enterNewPassword": "Enter new password",
+    "confirmNewPassword": "Confirm new password",
+    "enterPassword": "Please enter the password",
+    "enterPasswordAgain": "Please enter the password again",
+    "passwordsDoNotMatch": "Passwords do not match!",
+    "systemQuota": "System Quota",
+    "totalRegisterUser": "Total Register User",
+    "totalActiveUser": "Total Active User"
+  },
+  "financial": {
+    "wallet": {
+      "form": {
+        "walletAddress": "Wallet Address",
+        "secretKey": "Secret key"
+      },
+      "title": {
+        "oddEven": "Odd/Even",
+        "bigSmall": "Big/Small",
+        "company": "Company"
+      },
+      "oddEven": {
+        "amount_limit": "Limit Balance",
+        "amount_remaining": "Balance After Deduct",
+        "amount_min": "Minimum Balance",
+        "table": {
+          "no": "No",
+          "type": "type",
+          "walletAddress": "Wallet Address",
+          "secretKey": "SecretKey",
+          "balance": "Balance",
+          "gas": "Gas",
+          "status": "Status",
+          "action": "Action"
+        }
+      }
+    },
+    "walletLog": {
+      "search": {
+        "date": "Date",
+        "transactionId": "Transaction ID",
+        "fromAddress": "From",
+        "toAddress": "To",
+        "transactionType": "Transaction Type",
+        "status": "Status",
+        "startDate": "Start Date",
+        "endDate": "End Date"
+      },
+      "table": {
+        "date": "Date",
+        "transactionId": "Transaction ID",
+        "fromWalletAddress": "From Wallet Address",
+        "toWalletAddress": "To Wallet Address",
+        "transactionType": "Transaction Type",
+        "amount": "Amount",
+        "status": "Status",
+        "actions": "Actions",
+        "walletAddress": "Wallet Address",
+        "receivingWallet": "Receiving Wallet",
+        "bet": "Bet"
+      }
+    }
+  },
+  "system": {
+    "announcement": {
+      "search": {
+        "status": "Status",
+        "type": "Type",
+        "language": "Language"
+      },
+      "table": {
+        "notice": "Notice",
+        "status": "Status",
+        "show": "Show",
+        "content": "Content",
+        "type": "Type",
+        "actions": "Action"
+      },
+      "option": {
+        "all": "All",
+        "information": "Information",
+        "member": "Member"
+      },
+      "form": {
+        "type": "Type",
+        "updateAnnouncement": "Update",
+        "createAnnouncement": "Create"
+      }
+    },
+    "maintenance": {
+      "table": {
+        "whitelist": "Whitelist IP",
+        "description": "Description",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "search": {
+        "maintenanceOnOff": "Maintenance Off/On"
+      },
+      "form": {
+        "ip": "Whitelist IP",
+        "addNewWhitelistIP": "Add New Whitelist IP",
+        "enableDisable": "Enable / Disable Maintenance Mode",
+        "description": "Description"
+      },
+      "option": {
+        "enable": "Enable",
+        "disable": "Disable"
+      }
+    }
+  },
+  "productManagement": {
+    "gameSetup": {
+      "option": {
+        "oddEven": "Odd/Even",
+        "bigSmall": "Big/Small"
+      },
+      "form": {
+        "oddType": "Odd Type",
+        "payoutRadio": "Payout Radio",
+        "betAmount": "Bet Amount 1:",
+        "descriptionText": "Example: Setup 1:0.95. If the banker or player win, the other side pay 1. If the banker or player lose, the other side earns 0.95, and the company earns 0.05."
+      }
+    }
+  },
+  "agentCommissionReport": {
+    "platformCommission": {
+      "platformCommissionReport": "Platform Commission Report",
+      "unSettled": "Unsettled",
+      "settled": "Settled",
+      "form": {
+        "date": "Date",
+        "walletAddress": "Wallet Address",
+        "agentCode": "Agent Code",
+        "originalAgent": "Original Agent",
+        "status": "Status"
+      },
+      "table": {
+        "date": "Date",
+        "walletAddress": "Wallet Address",
+        "agentCode": "Agent Code",
+        "originalAgent": "Original Agent",
+        "totalValidBet": "Total Valid Bet",
+        "percentage": "Percentage",
+        "commission": "Commission",
+        "status": "Status"
+      }
+    }
+  },
+  "agentBanker": {
+    "agentSetup": {
+      "agentSetup": "Agent Setup",
+      "option": {
+        "hashPlatform": "Hash Platform",
+        "hashGame": "Hash Game"
+      },
+      "form": {
+        "type": "Type",
+        "agentShare": "Agent Share",
+        "agentLayer1": "Agent Layer 1",
+        "agentLayer2": "Agent Layer 2",
+        "agentLayer3": "Agent Layer 3"
+      }
+    },
+    "bankerSetup": {
+      "bankerConfig": "Banker Configuration",
+      "publicBankShare": "Public Banker sharing",
+      "applyBanker": "Apply Banker",
+      "table": {
+        "type": "Type",
+        "company": "Company",
+        "actions": "Actions",
+        "publicBanker": "Public Banker"
+      },
+      "form": {
+        "oddEven": "Odd/Even",
+        "bigSmall": "Big/Small",
+        "type": "Type",
+        "betLimit": "Bet Limit",
+        "termBanker": "Term Banker",
+        "publicBanker": "Public Banker",
+        "company": "Company"
+      }
+    }
+  },
+  "backOffice": {
+    "adminAccount": {
+      "searchCondition": "Search Condition",
+      "changePassword": "Change Password",
+      "table": {
+        "No": "No",
+        "username": "Username",
+        "fullName": "Full Name",
+        "status": "Status",
+        "position": "Position",
+        "lastLoginTime": "Last Login Time",
+        "lastLoginIP": "Last Login IP",
+        "operate": "Operate"
+      },
+      "option": {
+        "enable": "Enable",
+        "disable": "Disable",
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "form": {
+        "username": "Username",
+        "fullName": "Full Name",
+        "password": "Password",
+        "updatePassword": "Reset Password",
+        "comfirmPassword": "Confirm Password",
+        "confirmPassword": "Confirm Password",
+        "passwordsDoNotMatch": "Passwords don't match!",
+        "position": "Position"
+      },
+      "search": {
+        "username": "Username",
+        "status": "Status",
+        "permission": "Login Permission"
+      }
+    },
+    "roleManagement": {
+      "assignAuthrityModule": "Assign Authrity Module",
+      "selectAll": "Select All",
+      "deselectAll": "Deselect All",
+      "assignAuthority": "Assign Authority",
+      "assignAuth": "Assign Authority",
+      "search": {
+        "memberId": "Member Id",
+        "walletAddress": "Wallet Address",
+        "accountCreateDate": "Account Creation Date",
+        "accountLoginTime": "Account Login Time",
+        "parentAgentCode": "Parent Agent Code",
+        "agentCode": "Agent Code",
+        "jobTitle": "Job Title",
+        "type": "Status"
+      },
+      "table": {
+        "position": "Position",
+        "jobLevel": "Job Level",
+        "module": "Module",
+        "modules": "Modules",
+        "permissions": "Permissions",
+        "actions": "Actions"
+      },
+      "permission": {
+        "dashboard": "Dashboard",
+        "financial_management": "Financial Management",
+        "wallet_management": "Wallet Management",
+        "odd_even": "Odd/Even",
+        "big_small": "Big/Small",
+        "company": "Company",
+        "wallet_transfer_log": "Wallet Transfer Log",
+        "member_management": "Member Management",
+        "member_list": "Members List",
+        "product_management": "Product Management",
+        "odd_setup": "Odd Setup",
+        "product_report": "Product Report",
+        "member_winlose_report": "Member Win/Lost Report",
+        "member_invalid_bet_report": "Member Invalid Bet Report",
+        "agent_commission_report": "Agent Commission Report",
+        "platform_commission_report": "Platform Commission Report",
+        "hash_game_commission_report": "Hash Game Commission Report",
+        "agent_and_banker": "Agent And Banker",
+        "agent_setup": "Agent Setup",
+        "banker_setup": "Banker setup",
+        "banker_configuration": "Banker Configuration",
+        "public_bank_sharing": "Public Banker Sharing",
+        "system_management": "System Management",
+        "announcement": "Announcement",
+        "maintenance_mode": "Maintenance Mode",
+        "back_office_management": "Back office Management",
+        "admin_account": "Admin Account",
+        "role_management": "Role Management"
+      },
+      "form": {
+        "addParentAgent": "Create Operator Profile",
+        "updateParentAgent": "Modify Operator Profile",
+        "jobTitle": "Job Title",
+        "jobLevel": "Job Level"
+      }
+    }
+  },
+  "memberManagement": {
+    "memberList": {
+      "button": {
+        "updateParentAgent": "Update Parent Agent"
+      },
+      "option": {},
+      "search": {
+        "memberId": "Member ID",
+        "walletAddress": "Wallet Address",
+        "accountCreateDate": "Account Create Date",
+        "accountLoginTime": "Account Login Time",
+        "parentAgentCode": "Parent Agent Code",
+        "type": "Type"
+      },
+      "table": {
+        "memberId": "Member ID",
+        "agentCode": "Agent Code",
+        "walletAddress": "Wallet Address",
+        "parentCode": "Parent Code",
+        "status": "Status",
+        "registrationDetail": "Registration Detail",
+        "recentLoginDetail": "Recent Login Detail",
+        "mainWalletBalance": "Main wallet Balance",
+        "actions": "Actions"
+      },
+      "form": {
+        "updatePassword": "Update Password",
+        "password": "Password",
+        "newParentAgent": "New Parent Agent",
+        "updateParentAgent": "Update Parent Agent",
+        "confirmPassword": "Confirm Password"
+      }
+    }
+  },
+  "alertModal": {
+    "switchLanguage": "Switch Language Success",
+    "updateStatus": "Status updated successfully",
+    "failToFetchDashbaordData": "Failed to fetch dashboard data.",
+    "errorFetchingOrderList": "Error fetching order list",
+    "errorFetchingWithdrawList": "Error fetching withdraw list",
+    "callbackSuccess": "Callback Successful",
+    "walletRuleSaveSuccess": "Wallet rules saved successfully",
+    "walletCreateSuccess": "Wallet created successfully",
+    "deleteSuccess": "Deleted successfully!",
+    "deletionCancel": "Deletion Cancelled",
+    "failToFetchWalletList": "Failed to fetch wallet list",
+    "failToLoadRiskConfiguration": "Failed to load risk configuration",
+    "whitelistCreateSuccess": "API IP whitelist created successfully",
+    "greaterThanZero": "Amounts must be greater than zero",
+    "minimumBalanceGreaterThanMaximum": "Minimum amount cannot be greater than maximum amount",
+    "saveSuccessfully": "Save successfully!",
+    "changePasswordSuccess": "Password changed successfully",
+    "updatedSuccessfully": "Updated successfully"
+  },
+  "confirmModal": {
+    "confirmStatusChange": "Confirm Status Change",
+    "confirmDeactivate": "Are you sure you want to deactivate this account?",
+    "confirmActivate": "Are you sure you want to activate this account?",
+    "comfirmDelete": "Are you sure you want to delete?",
+    "callbackConfirm": "Are you sure you want to manually callback this order?",
+    "confirmDeleteWallet": "Are you sure you want to delete this wallet?",
+    "reLogin": "Re-Login",
+    "confirmLogout": "Confirm logout",
+    "tokenInvalid": "Token expired, please re-login",
+    "confirmDelete": "Are you sure you want to delete?",
+    "confirmAction": "Confirm Action",
+    "doYouWantToEnableMaintenanceMode": "Do you want to enable maintenance mode?"
+  },
+  "please enter a valid IP address.": "please enter a valid IP address.",
+  "update failed": "Update failed",
+  "walletAddress": "Wallet Address",
+  "receivingWallet": "Receiving Wallet",
+  "bet": "Bet",
+  "date": "Date",
+  "action": "Action",
+  "maintenanceModeEnableDisable": "Maintenance Mode Enable/Disable",
+  "maintenanceMode": "Maintenance Mode",
+  "enableDisableMaintenanceModeonGame": "Enable/Disable Maintenance Mode on Game",
+  "addWallet": "Add Wallet",
+  "start": "Start",
+  "stop": "Stop",
+  "dealingTime": "Dealing Time",
+  "bettingLimit": "Betting Limit",
+  "capital": "Capital",
+  "permissionDenied": "Permission Denied",
+  "walletAddedSuccessfully": "Wallet added successfully",
+  "logout": "Log Out",
+  "passwordIsRequired": "Password is required",
+  "walletAddressIsRequired":"Wallet Address is required"
+}

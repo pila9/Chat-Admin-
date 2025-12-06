@@ -1,0 +1,49 @@
+// sidebar
+$menuText:#bfcbd9;
+$menuActiveText:#409EFF;
+$subMenuActiveText:#f4f4f5; //https://github.com/ElemeFE/element/issues/12951
+
+$menuBg:#304156;
+$menuHover:#263445;
+
+$subMenuBg:#1f2d3d;
+$subMenuHover:#001528;
+
+$sideBarWidth: 230px;
+
+// button color
+$buttonText: #ffffff;
+$buttonBg: #409EFF;
+$buttonHover: #66b1ff;
+$buttonActive: #409EFF;
+$buttonHoverText: #ffffff;
+
+// reset button
+$buttonResetText: #606266;
+$buttonResetBg: #FFF;
+$buttonResetBorder: #DCDFE6;
+$buttonResetHoverText: #409EFF;
+$buttonResetHoverBg: #ecf5ff;
+
+// the :export directive is the magic sauce for webpack
+// https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+:export {
+  menuText: $menuText;
+  menuActiveText: $menuActiveText;
+  subMenuActiveText: $subMenuActiveText;
+  menuBg: $menuBg;
+  menuHover: $menuHover;
+  subMenuBg: $subMenuBg;
+  subMenuHover: $subMenuHover;
+  sideBarWidth: $sideBarWidth;
+  buttonText: $buttonText;
+  buttonBg: $buttonBg;
+  buttonHover: $buttonHover;
+  buttonHoverText: $buttonHoverText;
+  buttonActive: $buttonActive;
+  buttonResetText: $buttonResetText;
+  buttonResetBg: $buttonResetBg;
+  buttonResetBorder: $buttonResetBorder;
+  buttonResetHoverText: $buttonResetHoverText;
+  buttonResetHoverBg: $buttonResetHoverBg;
+}
